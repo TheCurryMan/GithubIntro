@@ -9,6 +9,7 @@ Cereal
 Cucumbers
 Eggplants
 English Walnuts
+Guava
 Garbanzo Beans
 Avocado
 Juice
@@ -19,3 +20,4 @@ Blueberries
 Blue Bananas
 Mangos
 Lychee
+Peache
